@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Layar Pinisi — 60 Cards, 5 Suits, 9 Captains, One Archipelago Duel</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #04121f;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+  }
+  canvas {
+    width: min(100vw, 177.78vh);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.65);
+  }
+  #autotest {
+    display: none;
+    position: fixed; left: 12px; top: 12px; z-index: 9;
+    background: rgba(3, 16, 28, 0.94); color: #a7f3d0;
+    padding: 14px 18px; border-radius: 10px;
+    font: 14px/1.5 monospace; white-space: pre-wrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="sea" width="1280" height="720" aria-label="Layar Pinisi card game"></canvas>
+<pre id="autotest"></pre>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
