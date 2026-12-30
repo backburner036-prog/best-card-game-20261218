@@ -1,0 +1,16 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Smoke check etalase files
+        run: |
+          test -f README.md
+          test -f LICENSE
+          test -f AGENTS.md
+          test -f FAQ.md
+          test -f CHANGELOG.md
+          test -d game
+          ls game/index.html
