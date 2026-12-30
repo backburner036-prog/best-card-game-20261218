@@ -1,5 +1,7 @@
 # Layar Pinisi — 60 Cards, 5 Suits, 9 Captains, One Archipelago Duel
 
+Docs: [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Layar Pinisi — 60 Cards, 5 Suits, 9 Captains, One Archipelago Duel.** A trick-taking card duel across nine Indonesian harbours, from Sunda Kelapa to Jayapura. The contract suit is trump and changes every trick, you must follow the led suit, and the signature **Tell-Tide Reading** mechanic keeps two of the captain's cards face up with a declared intent (TRUMP / SAVE HIGH / CHASE) — read the tell, counter it, and collect Counter-Tide +5.
