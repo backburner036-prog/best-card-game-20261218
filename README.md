@@ -25,3 +25,5 @@ python3 -m http.server 8000 --directory game
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+**Docs:** [Troubleshooting](docs/TROUBLESHOOTING.md)
