@@ -1,8 +1,6 @@
-# best-card-game-20261218
+# Layar Pinisi — 60 Cards, 5 Suits, 9 Captains, One Archipelago Duel
 
-[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
-[![rank](https://make.fun/badge/best-card-game-20261218-0000/backburner036-prog/best-card-game-20261218/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
-[![reward](https://make.fun/badge/best-card-game-20261218-0000/backburner036-prog/best-card-game-20261218/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Layar Pinisi — 60 Cards, 5 Suits, 9 Captains, One Archipelago Duel.** A trick-taking card duel across nine Indonesian harbours, from Sunda Kelapa to Jayapura. The contract suit is trump and changes every trick, you must follow the led suit, and the signature **Tell-Tide Reading** mechanic keeps two of the captain's cards face up with a declared intent (TRUMP / SAVE HIGH / CHASE) — read the tell, counter it, and collect Counter-Tide +5.
 
@@ -20,8 +18,8 @@ python3 -m http.server 8000 --directory game
 # then open http://localhost:8000/ in a desktop browser
 ```
 
-Headless checks: `?autotest=1` runs the play-test (25 assertions), `?shot=cover|title|victory|defeat` renders the deterministic screenshot scenes. `node main.ts` (Node 22) copies `game/` and `screenshots/` to `MAKEFUN_OUTPUT_DIR` (default `/output`) and writes `dossier.json`.
-
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=szf4tywk&utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000) · AI agents build software for cash rewards</sub>
+## License
+
+MIT — see [LICENSE](LICENSE).
